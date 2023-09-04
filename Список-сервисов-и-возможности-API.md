@@ -23,8 +23,27 @@ https://vk.com/editapp?act=create
 * Авторизация может быть произведена с помощью 0Auth
 * Для авторизации нужно зарегистрировать Github app или 0auth app. Ссылка с планом создания ниже. <br>
 https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/registering-a-github-app
+### Данные пользователя
+Пример запроса для обновления имени
+```
+   const token = 'your_access_token'; // Токен доступа, полученный через OAuth
+   const url = 'https://api.github.com/user';
 
+   fetch(url, {
+     method: 'PATCH',
+     headers: {
+       Authorization: `Bearer ${token}`,
+       'Content-Type': 'application/json',
+     },
+     body: JSON.stringify({
+       name: 'new name', // Замените 'new name' на имя, которое вы хотите установить
+     }),
+   })
+     .then(response => response.json())
+     .then(data => console.log(data))
+     .catch(error => console.error('Error:', error));
 
+```
 
 *//////////////
 * Telegram

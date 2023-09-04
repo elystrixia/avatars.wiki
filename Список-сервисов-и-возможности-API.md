@@ -1,4 +1,5 @@
 # VK
+### Для взаимодействия с api можно использовать vk sdk
 * ✔️ Можно сменить аватарку
 * ✔️ Можно изменить данные пользователя, но через Standalone
 ### Авторизация
@@ -15,8 +16,17 @@ https://vk.com/editapp?act=create
 Чтобы поменять данне пользователя нужно использовать Standalone метод
 * account.saveProfileInfo 
 # GitHub
+### GitHub имеет RestAPI и GraphQL API
 * ❌ Нельзя сменить аватарку
 * ✔️ Можно изменить данные пользователя
+### Авторизация
+* Авторизация может быть произведена с помощью 0Auth
+* Для авторизации нужно зарегистрировать Github app или 0auth app. Ссылка с планом создания ниже. <br>
+https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/registering-a-github-app
+
+
+
+*//////////////
 * Telegram
 * Discord
 * EpicGames

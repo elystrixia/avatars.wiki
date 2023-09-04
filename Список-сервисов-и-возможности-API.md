@@ -21,10 +21,10 @@ https://vk.com/editapp?act=create
 * ✔️ Можно изменить данные пользователя
 ### Авторизация
 * Авторизация может быть произведена с помощью 0Auth
-* Для авторизации нужно зарегистрировать Github app или 0auth app. Ссылка с планом создания ниже. <br>
+* Для авторизации нужно зарегистрировать Github app или 0auth app. Ссылка с планом создания ниже <br>
 https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/registering-a-github-app
 ### Данные пользователя
-Пример запроса для обновления имени
+Пример запроса для обновления имени:
 ```
    const token = 'your_access_token'; // Токен доступа, полученный через OAuth
    const url = 'https://api.github.com/user';

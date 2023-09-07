@@ -44,16 +44,18 @@ https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/re
      .catch(error => console.error('Error:', error));
 
 ```
-
-*//////////////
 # Telegram
 * ✔️ Можно сменить аватарку через бота
 * ✔️ Можно изменить данные пользователя
 # Discord
 * ❌ Нельзя сменить аватарку
 * ❌ Нельзя изменить данные пользователя
+# Steam
+* ❌ Нельзя сменить аватарку
+* ❌ Нельзя изменить данные пользователя
+
+*//////////////
 * EpicGames
-* Steam
 * Instagram
 * Riot
 * Reddit

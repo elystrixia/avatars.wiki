@@ -46,7 +46,9 @@ https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/re
 ```
 
 *//////////////
-* Telegram
+# Telegram
+* ✔️ Можно сменить аватарку через бота
+* ✔️ Можно изменить данные пользователя
 * Discord
 * EpicGames
 * Steam

@@ -59,6 +59,9 @@ https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/re
 # YouTube
 * ❌ Нельзя сменить аватарку
 * ❌ Нельзя изменить данные пользователя
+# Microsoft
+* ❌ Нельзя сменить аватарку
+* ✔️ Можно изменить данные пользователя
 # Instagram
 ### API доступно только для бизнес аккаунтов
 
@@ -71,5 +74,5 @@ https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/re
 * Twitch
 * X (Twitter)
 * Xbox
-* Microsoft
+
 * Yandex

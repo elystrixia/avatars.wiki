@@ -53,10 +53,11 @@ https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/re
 # Steam
 * ❌ Нельзя сменить аватарку
 * ❌ Нельзя изменить данные пользователя
+# Instagram
+### API доступно только для бизнес аккаунтов
 
 *//////////////
 * EpicGames
-* Instagram
 * Riot
 * Reddit
 * Spotify

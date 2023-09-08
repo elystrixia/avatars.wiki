@@ -53,8 +53,12 @@ https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/re
 # Steam
 * ❌ Нельзя сменить аватарку
 * ❌ Нельзя изменить данные пользователя
+# Google
+* ❌ Нельзя сменить аватарку
+* ✔️ Можно изменить данные пользователя
 # Instagram
 ### API доступно только для бизнес аккаунтов
+
 
 *//////////////
 * EpicGames
@@ -65,6 +69,6 @@ https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/re
 * X (Twitter)
 * Xbox
 * Microsoft
-* Google
+
 * YouTube
 * Yandex
